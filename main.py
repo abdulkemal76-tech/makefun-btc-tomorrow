@@ -9,7 +9,8 @@ Saturday's $40,800 low. The FOMC decides Wed 9 Dec, 2pm ET; a 25bp hike
 is 91-100% priced in, so the decision is a relief event, not a shock.
 Target $50,000 (the published bullish trigger); dead on a daily close
 below $45,000 (the published bearish trigger). $4.5B of leverage was
-flushed in the washout, so the rebound runs on a clean book.
+flushed in the washout, so the rebound runs on a clean book — no
+overhang of stale longs to trip the move on the way up.
 """
 
 import os

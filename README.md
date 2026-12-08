@@ -12,7 +12,7 @@ and an exact invalidation level — to `/output/entry.txt`.
 
 ## The call
 
-> Tomorrow BTC breaks $50,000: the Fed's 25bp hike is 91–100% priced in, so
+> Tomorrow BTC breaks $50,000: the Fed's 25bp hike is 91-100% priced in, so
 > Wednesday's 2pm ET decision removes the overhang instead of creating one,
 > and the rebound off Saturday's $40,800 low keeps running with $4.5B of
 > leverage already flushed. Dead on a daily close below $45,000.
